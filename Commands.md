@@ -10,6 +10,7 @@ Arguments enclosed in `{}` are required.
 
 ### /dailyrewards [open]
 **Permision: dailyrewards.open**
+
 Open the DailyRewards menu. Player-only command.
 
 # Admin Commands
