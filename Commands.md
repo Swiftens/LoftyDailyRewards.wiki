@@ -1,36 +1,30 @@
 These are the commands that can be run by players/console. Each command has their respective permissions linked to them.
 
-All commands start with `/dailyrewards`
-
-Arguments enclosed in `[]` are optional.
-
+All commands start with `/dailyrewards`  
+Arguments enclosed in `[]` are optional.  
 Arguments enclosed in `{}` are required.
 
-# Player Commands
+## Player Commands
+**/dailyrewards [open]**  
+&ensp;_dailyrewards.open_  
+&ensp;Open the DailyRewards menu. Player-only command.
 
-### /dailyrewards [open]
-**Permision: dailyrewards.open**
 
-Open the DailyRewards menu. Player-only command.
+## Admin Commands
 
-# Admin Commands
+**/dailyrewards reload**  
+&ensp;_dailyrewards.reload_  
+&ensp;Reload the configuration files.  
 
-### /dailyrewards reload
-**Permission: dailyrewards.reload**
+**/dailyrewards skip {player}**  
+&ensp;_dailyrewards.skip_  
+&ensp;Skips the player's waiting time for the next claim.
 
-Reload the configuration files.
+**/dailyrewards set streak {player} {amount}**  
+&ensp;_dailyrewards.set_  
+&ensp;Change the player's CURRENT streak to the specified amount.
 
-### /dailyrewards skip {player}
-**Permission: dailyrewards.skip**
+**/dailyrewards set higheststreak {player} {amount}**  
+&ensp;_dailyrewards.set_  
+&ensp;Change the player's HIGHEST streak to the specified amount.
 
-Skips the player's waiting time for the next claim.
-
-### /dailyrewards set streak {player} {amount}
-**Permission: dailyrewards.set**
-
-Change the player's CURRENT streak to the specified amount.
-
-### /dailyrewards set higheststreak {player} {amount}
-**Permission: dailyrewards.set**
-
-Change the player's HIGHEST streak to the specified amount.
