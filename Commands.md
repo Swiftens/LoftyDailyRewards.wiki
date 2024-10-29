@@ -1,4 +1,5 @@
-These are the commands that can be run by players/console. Each command has their respective permissions (written in italics) linked to them .
+These are the commands that can be run by players/console.  
+Each command has their respective permissions (written in italics) linked to them .
 
 All commands start with `/dailyrewards`  
 Arguments enclosed in `[]` are optional.  
