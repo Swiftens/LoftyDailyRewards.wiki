@@ -1,4 +1,4 @@
-These are the commands that can be run by players/console. Each command has their respective permissions linked to them.
+These are the commands that can be run by players/console. Each command has their respective permissions (written in italics) linked to them .
 
 All commands start with `/dailyrewards`  
 Arguments enclosed in `[]` are optional.  
@@ -9,6 +9,8 @@ Arguments enclosed in `{}` are required.
 &ensp;_dailyrewards.open_  
 &ensp;Open the DailyRewards menu. Player-only command.
 
+**/dailyrewards help**  
+&ensp;Shows a list of commands that the player can use.
 
 ## Admin Commands
 
