@@ -2,7 +2,7 @@ These are the commands that can be run by players/console.
 Each command has their respective permissions (written in italics) linked to them.
 
 All commands start with `/dailyrewards`  
-Aliases: `daily` `loftydaily` `loftydailyrewards`
+Aliases: `daily`, `loftydaily`, `loftydailyrewards`  
 Arguments enclosed in `[]` are optional.  
 Arguments enclosed in `{}` are required.
 
