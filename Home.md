@@ -2,6 +2,7 @@ Welcome to the LoftyDailyRewards wiki!
 
 LoftyDailyRewards is a plugin that allows your Minecraft players to receive in-game rewards by logging in to the server. Rewards are as simple commands so they can be anything!
 
+## Navigation
 * [Home](https://github.com/Swiftens/LoftyDailyRewards/wiki)
 ***
 ### Setup  
