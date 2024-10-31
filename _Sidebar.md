@@ -8,3 +8,4 @@
 ***
 ### References
 * [Commands](https://github.com/Swiftens/LoftyDailyRewards/wiki/Commands)
+* [PlaceholderAPI](https://github.com/Swiftens/LoftyDailyRewards/wiki/PlaceholderAPI)
