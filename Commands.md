@@ -32,3 +32,9 @@ Arguments enclosed in `{}` are required.
 &ensp;_dailyrewards.set_  
 &ensp;Change the player's HIGHEST streak to the specified amount.
 
+**/dailyrewards migrate [player]**  
+&ensp;_dailyrewards.migrate_  
+&ensp;Migrates from SQLite to MySQL and vice versa.  
+&ensp;If player is indicated, migrate only that players data and OVERRIDE.  
+&ensp;If player is not indicated, migrate everyone's data WITHOUT OVERRIDING CURRENT DATA.      
+
